@@ -11,8 +11,11 @@
 #### Views
 #### Budget
 #### HTML
+
 * home.html<br />
+
   * Add Fixed Action Button
+
 ```html
 <div class="fixed-action-btn">
     <a class="btn-floating btn-large red">
@@ -23,7 +26,10 @@
     </ul>
   </div>
 ```
+
 * billender.html
+
   * Copy of home.html
   * Eventually create seperate html for list view
+
 #### Javascript
