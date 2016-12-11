@@ -12,6 +12,6 @@
 #### Budget
 #### HTML
 * home.html
-**Add Fixed Action Button
+** Add Fixed Action Button
 
 #### Javascript
