@@ -9,11 +9,25 @@
 ### Possible Improvements
 ### Design
 #### Views
+* New View to display billender
+  * Call Budget.calender_build()
+  * Display html in billender.html
+  * Request Format:
+      button name: date_billender_btn
+      form action: config
+      Need something to tell form date
+      
 #### Budget
+#### Urls
+* ./GreenPrint/urls.py
+
+```python
+url(r'^billender/$', billender, name='billender'),
+```
+
 #### HTML
 
 * home.html<br />
-
   * Add Fixed Action Button
 
 ```html
@@ -28,8 +42,8 @@
 ```
 
 * billender.html
-
   * Copy of home.html
   * Eventually create seperate html for list view
+  * Copy modal from home for editing items
 
 #### Javascript
