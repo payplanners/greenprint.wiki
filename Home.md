@@ -45,5 +45,6 @@ url(r'^billender/$', billender, name='billender'),
   * Copy of home.html
   * Eventually create seperate html for list view
   * Copy modal from home for editing items
+  * Model calender html to match list so we can reuse edit item modal
 
 #### Javascript
