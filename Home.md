@@ -53,7 +53,7 @@ url(r'^billender/$', billender, name='billender'),
 
 #### Javascript
 * formload.loadModalForm()
-  *Will need to identify form data by something other than td
+  * Will need to identify form data by something other than td
 ```javascript
 //find each td element and populate form 
     row.find("[name^=id_").each(function(){ 
