@@ -46,10 +46,17 @@ url(r'^billender/$', billender, name='billender'),
   * Eventually create seperate html for list view
   * Copy modal from home for editing items
   * Model calender html to match list so we can reuse edit item modal
-    * itemID - Each item will be wrapped in span 
+    * Each item will be wrapped in div 
       id = {{item_id}} 
-      name = {{item_id}} + _header
-      
+      data-note="{{ item.itemnote }}"
+      data-cycle="{{ item.cycle }}"
+      class="modal-form-trigger">
+   *  Additional Information store in children <p>
+      id_effectiveDate
+      id_itemName
+      id_parentItem
+      id_itemAmmount
+      id_runningTotal
 
 #### Javascript
 * formload.loadModalForm()
