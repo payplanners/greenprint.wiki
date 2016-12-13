@@ -30,7 +30,7 @@ def billender(request):
 
 #### Budget
 * ./payplanner/budget.py
-
+  * Option 1 - Build Calander and parse apart
 ```python
 from calendar import HTMLCalendar
 
@@ -41,6 +41,8 @@ def build_cal(user, year, month):
     return cal_month
 ```
 
+  * Option 2 - Expand HTMLCalendar Class
+  * Need to add option to Budget.build to pull month
 #### Urls
 * ./GreenPrint/urls.py
 
