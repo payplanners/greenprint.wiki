@@ -16,8 +16,30 @@
       button name: date_billender_btn
       form action: config
       Need something to tell form date
-      
+
+```python
+
+def billender(request):
+    year = something
+    month = something
+    billender = Budget.build_cal()
+    temp = 'billender.html'
+    c = {'billender': billender}
+    render(request, temp, c)
+
 #### Budget
+* ./payplanner/budget.py
+
+```python
+from calendar import HTMLCalendar
+
+def build_cal(user, year, month):
+    cal = HTMLCalendar(6)
+    cal_month = cal.formatmonth(year, month)
+    
+    return cal_month
+```
+
 #### Urls
 * ./GreenPrint/urls.py
 
