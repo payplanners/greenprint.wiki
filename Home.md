@@ -42,7 +42,61 @@ def build_cal(user, year, month):
 ```
 
   * Option 2 - Expand HTMLCalendar Class
-  * Need to add option to Budget.build to pull month
+
+```python
+#widgets.py
+class BillendarHTML(HTMLCalendar):
+
+    """Class to form html calendar html widgets with budget info"""
+
+    def __init__(self, firstweekday, user):
+
+        super(BillendarHTML, self).__init__(firstweekday)
+
+        self.user = user
+
+    def formatmonth(self, theyear, themonth):
+
+        output = []
+        calendaritems = {}
+        #Get Budget for self.user for month
+        lineitems = Budget.build(self.user,month=(themonth,theyear))
+        
+        #Create HTML Objects for each line item
+        for line in lineitems:
+            
+            display = ("%s - %s" % (line['name'],line['amount']))
+            itemdate = line['itemdate']
+            element = BeautifulSoup('<div id="%s"><p>%s</p></div>' % (line['itemid'], display))
+            #YOU ARE HERE!!!!
+            #Add element object to dictionary
+            try:
+                calendaritems[itemdate].append(element)
+            except KeyError:
+                calendaritems[itemdate] = [element,]
+           
+                                    
+        #Render Initial HTML
+        html_doc = super(BillendarHTML, self).formatmonth(theyear, themonth)
+
+        #Parse calendar and add in budget items
+        soup = BeautifulSoup(html_doc, 'html.parser')
+        table = soup.table
+        i = 1
+        
+        for daycell in table.find_all("td"):
+            #theday = int(daycell.text)
+            #curdate = date(theyear, themonth, theday)
+            #Insert any items matching curdate
+            #for ele in calendaritems[curdate]:
+                #daycell.append(ele)
+            output.append(daycell)
+        
+        #output.append(table)    
+        return lineitems
+        #return mark_safe(u''.join(output))
+```
+
 #### Urls
 * ./GreenPrint/urls.py
 
