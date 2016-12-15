@@ -131,11 +131,11 @@ url(r'^billender/$', billender, name='billender'),
       data-cycle="{{ item.cycle }}"<br />
       class="modal-form-trigger" <br />
    *  Additional Information store in children <p>
-      id_effectiveDate <br />
-      id_itemName <br />
-      id_parentItem <br />
-      id_itemAmmount <br />
-      id_runningTotal <br />
+      name = id_effectiveDate <br />
+      name = id_itemName <br />
+      name = id_parentItem <br />
+      name = id_itemAmmount <br />
+      name = id_runningTotal <br />
 
 #### Javascript
 * formload.loadModalForm()
