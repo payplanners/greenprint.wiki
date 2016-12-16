@@ -150,3 +150,5 @@ url(r'^billender/$', billender, name='billender'),
         $(form_input).val(data); 
     }); 
 ```
+
+* reevaluate hover function on budget row to fit div elements in calendar
