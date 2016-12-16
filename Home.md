@@ -10,8 +10,8 @@
 ### Design
 #### Views
 * New View to display billender
-  * Call Budget.calender_build()
   * Display html in billender.html
+  * Load form for modal
   * Request Format:
       button name: date_billender_btn
       form action: config
