@@ -1,8 +1,4 @@
 # Functions
-## List View
-### Description
-### Issues
-### Possible Improvements
 ## Billender View
 ### Description
 ### Issues
@@ -107,7 +103,8 @@ url(r'^billender/$', billender, name='billender'),
 #### HTML
 
 * home.html<br />
-  * Add Fixed Action Button
+  * ~~~Add Fixed Action Button~~~
+  
   
 ```html
 <div class="fixed-action-btn">
@@ -119,7 +116,9 @@ url(r'^billender/$', billender, name='billender'),
     </ul>
   </div>
 ```
-
+  * Add Income/Expense Buttons
+    * Location - Top of calendar
+    * Need to pass calling form location to add item form page so it loads billendar after adding item
 * billender.html
   * Copy of home.html
   * Eventually create seperate html for list view
