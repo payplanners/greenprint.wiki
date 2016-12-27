@@ -1,8 +1,15 @@
 # Functions
 ## Billender View
 ### Description
-### Issues
-### Possible Improvements
+Displays Budget in Calendar format
+### ToDo
+#### Formatting
+* Fixed cell height 
+* Create mobile formatting js function
+#### Functionality
+* Look into Reusing modal for edit items
+* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
+
 ### Design
 #### Views
 * New View to display billender
@@ -26,18 +33,7 @@ def billender(request):
 
 #### Budget
 * ./payplanner/budget.py
-  * Option 1 - Build Calander and parse apart
-```python
-from calendar import HTMLCalendar
-
-def build_cal(user, year, month):
-    cal = HTMLCalendar(6)
-    cal_month = cal.formatmonth(year, month)
-    
-    return cal_month
-```
-
-  * Option 2 - Expand HTMLCalendar Class
+  * Expand HTMLCalendar Class
 
 ```python
 #widgets.py
