@@ -1,4 +1,4 @@
 # Functions
 * [List View](https://github.com/payplanners/greenprint/wiki/List-View)
 * [Billendar View](https://github.com/payplanners/greenprint/wiki/Billendar)
-*  Reporting
+* [Reporting](https://github.com/payplanners/greenprint/wiki/Reporting)
