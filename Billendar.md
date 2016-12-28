@@ -3,11 +3,11 @@
 Displays Budget in Calendar format
 # ToDo
 
-## Formatting
+* Formatting
   * Fixed cell height 
   * Create mobile formatting js function
 
-## Functionality
+* Functionality
   * Look into Reusing modal for edit items
   * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 
