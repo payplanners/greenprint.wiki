@@ -17,6 +17,14 @@ Displays Budget in Calendar format
     * Get edit item modal working
     * Format text of budget items
 
+* Testing
+  * Adding Items
+    * Form loaded with selected date/single
+    * Billender loaded after submit
+
+  * Editing/Deleting Items
+    * Billender loaded after submit
+
 # Design
 ## Views
 * New View to display billender
