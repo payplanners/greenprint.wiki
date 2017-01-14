@@ -26,4 +26,6 @@ url(r'^payitoff/$', payitoff, name='payitoff'),
 
 ## HTML
 * Add button to FAB 
-
+```html
+<li><a class="btn-floating teal" href="{% url 'payitoff' %}"><i class="tiny material-icons">receipt</i></a></li>
+```
