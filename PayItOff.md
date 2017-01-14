@@ -9,6 +9,13 @@ Calculates pay schedule for certain amount/loan
 
 * Formatting
 
+## Urls
+* ./GreenPrint/urls.py
+
+```python
+url(r'^payitoff/$', payitoff, name='payitoff'),
+```
+
 ## Views
 * Displays Form, then displays report page with confirmation to add to budget
 
