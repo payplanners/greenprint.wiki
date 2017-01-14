@@ -7,7 +7,11 @@ Displays Custom reports for budget
   * Ability to move graphs on page
   
 ## urls.py
+* ./GreenPrint/urls.py
 
+```python
+url(r'^reporting/$', reporting, name='reporting'),
+```
 ## views.py
 * Reporting view
 
@@ -20,5 +24,7 @@ Displays Custom reports for budget
 
 ## HTML
 * Add button to FAB
-
+```html
+<li><a class="btn-floating teal" href="{% url 'reporting' %}"><i class="tiny material-icons">trending_up</i></a></li>
+```
 ## Javascript
