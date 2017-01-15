@@ -3,19 +3,20 @@
 Displays Budget in Calendar format
 # ToDo
 
-* Formatting
-  * Fixed cell height 
-  * Create mobile formatting js function
+## Formatting
+* Fixed cell height 
+* Create mobile formatting js function
 
-* Functionality
-  * Add Income/Expense buttons
-  * Look into Reusing modal for edit items
-  * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
-  * Export to CSV for google calendar integration
-  * Item Amount doesn't populate in edit item form
-  * day cell modal
-    * Get edit item modal working
-    * Format text of budget items
+## Functionality
+* Add Income/Expense buttons
+  * Buttons not working, check request data
+* Look into Reusing modal for edit items
+* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
+* Export to CSV for google calendar integration
+* Item Amount doesn't populate in edit item form
+* day cell modal
+  * Get edit item modal working
+  * Format text of budget items
 
 # Testing
  * Adding Items
@@ -26,6 +27,13 @@ Displays Budget in Calendar format
    * Billender loaded after submit
 
 # Design
+* Functionality
+  * Calendar Day click opens modal for larger view, Add Income/Expense
+  * Calendar loaded after item is added
+  * Item click open modal to edit/delete item
+  * Next and Previous month buttons in header
+  * Export to google calendar/ical
+
 ## Views
 * New View to display billender
   * Display html in billender.html
