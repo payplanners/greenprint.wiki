@@ -12,9 +12,10 @@ Displays Budget in Calendar format
 * Add Income/Expense buttons
   * Need to pass data to form to set date
   * When modal opens, use js to insert variables in form tag
-    ```html
+
+  ```html
 <form id="billender_form" action="{% url 'config'  cur_date %}" method="post">
-    ```
+  ```
   
 * Look into Reusing modal for edit items
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
