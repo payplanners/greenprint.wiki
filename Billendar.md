@@ -34,6 +34,11 @@ Displays Budget in Calendar format
 billender.html
 <input type="hidden" name="prev_page" value="billender" />
   ```
+  ```html
+config.html
+<input type="hidden" name="prev_page" value="{{ prevpage }}" />
+<input type="hidden" name="cur_date" value="{{ curdate }}" />
+  ``` 
   
   * Look for value in view, pass to hidden input on form via template context
   ```python
@@ -56,11 +61,6 @@ billender.html
   c = {'prevpage': prevpage,
        'curdate': curdate}
   ```
-  ```html
-config.html
-<input type="hidden" name="prev_page" value="{{ prevpage }}" />
-<input type="hidden" name="cur_date" value="{{ curdate }}" />
-  ``` 
 
   * After form submit, look again for prevpage, if found redirect to value
   ```python
