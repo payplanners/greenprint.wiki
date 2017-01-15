@@ -13,3 +13,8 @@ Design:
   * Triggers may need unique names
   * FAB Modal will loop through list of dictionaries containing location: url name, icon: icon test,
   * Contained within content block
+
+## Add Expense/Income forms
+Description: Enhance user experience  
+Design:
+  * Disable end date when single schedule selected
