@@ -32,11 +32,13 @@ Displays Budget in Calendar format
 
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 * Look into Reusing modal for edit items
-* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
-* Export to CSV for google calendar integration
 * Item Amount doesn't populate in edit item form
+* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 * day cell modal
   * Get edit item modal working
+* Export to CSV for google calendar integration
+
+
   
 
 # Testing
