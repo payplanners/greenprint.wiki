@@ -30,6 +30,7 @@ Displays Budget in Calendar format
       d = datetime.datetime.strptime(s, "%d %B %Y")
   ```
 
+* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 * Look into Reusing modal for edit items
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 * Export to CSV for google calendar integration
