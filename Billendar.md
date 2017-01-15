@@ -26,6 +26,7 @@ Displays Budget in Calendar format
   * Convert to datetime object in view, place into start date
   ```python
 if request.POST['cur_date']:
+
     s = request.POST['cur_date']:
     d = datetime.datetime.strptime(s, "%d %B %Y")
    ```
