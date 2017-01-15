@@ -21,16 +21,57 @@ Displays Budget in Calendar format
 <input type="hidden" name="cur_date" value="06 January 2017" />
   ```
   * Look into using a default
-  * Look into passing kwargs to view
-    * If not, pass as parameter and update home.html to pass today's date
   * Convert to datetime object in view, place into start date 
   ```python
-  if request.POST['cur_date']:
+  if cur_date in request.POST:
       s = request.POST['cur_date']
       d = datetime.datetime.strptime(s, "%d %B %Y")
   ```
 
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
+  * Add hidden input to html
+  ```html
+billender.html
+<input type="hidden" name="prev_page" value="billender" />
+  ```
+  
+  * Look for value in view, pass to hidden input on form via template context
+  ```python
+  views.py
+  #Add Income/Expense
+
+  #Check for previous page data
+  if prev_page in request.POST:
+      prevpage = request.POST['prev_page']
+  else:
+      prevpage = None
+  
+  #Already Added 
+  #Check for current date data
+  if cur_date in request.POST:
+      s = request.POST['cur_date']
+      d = datetime.datetime.strptime(s, "%d %B %Y")
+      curdate = d.date()
+     
+  c = {'prevpage': prevpage,
+       'curdate': curdate}
+  ```
+  ```html
+config.html
+<input type="hidden" name="prev_page" value="{{ prevpage }}" />
+<input type="hidden" name="cur_date" value="{{ curdate }}" />
+  ``` 
+
+  * After form submit, look again for prevpage, if found redirect to value
+  ```python
+  views.py
+  #Save Expense/Income
+  if prevpage is not None:
+      return redirect(prevpage, year=curdate.year, month=curdate.month)
+      #return redirect('%s/%s/%s' % (prevpage, curdate.year, curdate.month))
+  else:
+      return redirect('home')
+ 
 * Look into Reusing modal for edit items
 * Item Amount doesn't populate in edit item form
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
