@@ -7,6 +7,7 @@ Displays Budget in Calendar format
 * Fixed cell height 
 * Create mobile formatting js function
 * Make income text green
+* Format text of budget items on day cell modal
 
 ## Functionality
 * Add Income/Expense buttons
@@ -35,7 +36,7 @@ if request.POST['cur_date']:
 * Item Amount doesn't populate in edit item form
 * day cell modal
   * Get edit item modal working
-  * Format text of budget items
+  
 
 # Testing
  * Adding Items
