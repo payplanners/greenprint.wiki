@@ -24,7 +24,7 @@ Displays Budget in Calendar format
   * Look into passing kwargs to view
     * If not, pass as parameter and update home.html to pass today's date
   * Convert to datetime object in view, place into start date
-```python
+: ```python
 if request.POST['cur_date']:
     s = request.POST['cur_date']
     d = datetime.datetime.strptime(s, "%d %B %Y")
