@@ -6,6 +6,7 @@ Displays Budget in Calendar format
 ## Formatting
 * Fixed cell height 
 * Create mobile formatting js function
+* Make income text green
 
 ## Functionality
 * Add Income/Expense buttons
