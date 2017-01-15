@@ -58,9 +58,10 @@ config.html
       s = request.POST['cur_date']
       d = datetime.datetime.strptime(s, "%d %B %Y")
       curdate = d.date()
-     
+  curdate_str = (curdate.strftime("%d %B %Y"))
+
   c = {'prevpage': prevpage,
-       'curdate': curdate}
+       'curdate': curdate_str}
   ```
 
   * After form submit, look again for prevpage, if found redirect to value
