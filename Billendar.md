@@ -69,8 +69,7 @@ config.html
   views.py
   #Save Expense/Income
   if prevpage is not None:
-      return redirect(prevpage, year=curdate.year, month=curdate.month)
-      #return redirect('%s/%s/%s' % (prevpage, curdate.year, curdate.month))
+      return redirect('%s/%s/%s' % (prevpage, curdate.year, curdate.strftime("%m"))
   else:
       return redirect('home')
   ```
