@@ -14,21 +14,20 @@ Displays Budget in Calendar format
   * When modal opens:
     * Collect Month and year from th.month-label (ex. January 2017)
     * Prepend day (ex. '06 January 2017')
-    * use js to insert variables in form tag
+    * use js to insert variables in hidden input tag
 
   ```html
-<form id="billender_form" action="{% url 'config'  '06 January 2017' %}" method="post">
+<input type="hidden" name="cur_date" value="06 January 2017" />
   ```
   * Look into using a default
   * Look into passing kwargs to view
     * If not, pass as parameter and update home.html to pass today's date
-  * Convert to datetime object in view
+  * Convert to datetime object in view, place into start date
   ```python
-s = curdate
-d = datetime.datetime.strptime(s, "%d %B %Y")
+if request.POST['cur_date']:
+    s = request.POST['cur_date']:
+    d = datetime.datetime.strptime(s, "%d %B %Y")
    ```
-
-  * Will need to update home.html and home view to also take date
 
 * Look into Reusing modal for edit items
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
