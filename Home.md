@@ -19,3 +19,11 @@ Description: Enhance user experience
 
 Design:
   * Disable end date when single schedule selected
+
+## Alexa Skill
+Description: Build skills to interact with budget via Amazon Echo
+
+Design:
+* Find out next _n_  budget items
+* Find out whats due today, this week
+* Find out yearly totals
