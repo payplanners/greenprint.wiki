@@ -45,7 +45,7 @@ config.html
   views.py
 
   #Check for previous page data
-  if prev_page in request.POST:
+  if 'prev_page' in request.POST:
       prevpage = request.POST['prev_page']
   else:
       prevpage = None
@@ -54,7 +54,7 @@ config.html
 
   #Already Added 
   #Check for current date data
-  if cur_date in request.POST:
+  if 'cur_date' in request.POST:
       s = request.POST['cur_date']
       d = datetime.datetime.strptime(s, "%d %B %Y")
       curdate = d.date()
