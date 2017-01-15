@@ -7,6 +7,7 @@
 # Improvements
 ## Modal recycling
 Description: Move modals to base.html in order to be accessed by all extended pages
+
 Design: 
   * Modals must have unique names
   * Triggers may need unique names
