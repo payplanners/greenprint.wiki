@@ -72,7 +72,8 @@ config.html
       #return redirect('%s/%s/%s' % (prevpage, curdate.year, curdate.month))
   else:
       return redirect('home')
- 
+  ```
+
 * Look into Reusing modal for edit items
 * Item Amount doesn't populate in edit item form
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
