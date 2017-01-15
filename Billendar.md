@@ -16,7 +16,9 @@ Displays Budget in Calendar format
   ```html
 <form id="billender_form" action="{% url 'config'  cur_date %}" method="post">
   ```
-  
+  * Look into using a default
+  * Will need to update home.html and home view to also take date
+
 * Look into Reusing modal for edit items
 * Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
 * Export to CSV for google calendar integration
