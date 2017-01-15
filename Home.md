@@ -4,3 +4,11 @@
 * [PayItOff](https://github.com/payplanners/greenprint/wiki/PayItOff)
 * [Reporting](https://github.com/payplanners/greenprint/wiki/Reporting)
 
+# Improvements
+## Modal recycling
+Description: Move modals to base.html in order to be accessed by all extended pages
+Design: 
+  * Modals must have unique names
+  * Triggers may need unique names
+  * FAB Modal will loop through list of dictionaries containing location: url name, icon: icon test,
+  * Contained within content block
