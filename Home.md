@@ -3,6 +3,7 @@
 * [Billendar View](https://github.com/payplanners/greenprint/wiki/Billendar)
 * [PayItOff](https://github.com/payplanners/greenprint/wiki/PayItOff)
 * [Reporting](https://github.com/payplanners/greenprint/wiki/Reporting)
+* [Alexa Skills](https://github.com/payplanners/greenprint/wiki/Alexa-Skills)
 
 # Improvements
 ## Modal recycling
