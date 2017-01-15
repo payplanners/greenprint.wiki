@@ -67,16 +67,15 @@ config.html
   * After form submit, look again for prevpage, if found redirect to value
   ```python
   views.py
-  #Save Expense/Income
+  #Save Expense/Income && Cancel
   if prevpage is not None:
       return redirect('%s/%s/%s' % (prevpage, curdate.year, curdate.strftime("%m"))
   else:
       return redirect('home')
   ```
 
-* Look into Reusing modal for edit items
 * Item Amount doesn't populate in edit item form
-* Include page (List/Calendar) in hidden input, pass to view, use to determine template to load
+* Look into Reusing modal for edit items
 * day cell modal
   * Get edit item modal working
 * Export to CSV for google calendar integration
