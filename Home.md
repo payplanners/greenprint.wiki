@@ -16,5 +16,6 @@ Design:
 
 ## Add Expense/Income forms
 Description: Enhance user experience  
+
 Design:
   * Disable end date when single schedule selected
