@@ -43,7 +43,6 @@ config.html
   * Look for value in view, pass to hidden input on form via template context
   ```python
   views.py
-  #Add Income/Expense
 
   #Check for previous page data
   if prev_page in request.POST:
@@ -51,6 +50,8 @@ config.html
   else:
       prevpage = None
   
+  #Add Income/Expense
+
   #Already Added 
   #Check for current date data
   if cur_date in request.POST:
