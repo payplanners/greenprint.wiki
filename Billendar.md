@@ -11,12 +11,22 @@ Displays Budget in Calendar format
 ## Functionality
 * Add Income/Expense buttons
   * Need to pass data to form to set date
-  * When modal opens, use js to insert variables in form tag
+  * When modal opens:
+    * Collect Month and year from th.month-label (ex. January 2017)
+    * Prepend day (ex. '06 January 2017')
+    * use js to insert variables in form tag
 
   ```html
-<form id="billender_form" action="{% url 'config'  cur_date %}" method="post">
+<form id="billender_form" action="{% url 'config'  '06 January 2017' %}" method="post">
   ```
   * Look into using a default
+  * Look into passing kwargs to view
+  * Convert to datetime object in view
+  ```python
+s = curdate
+d = datetime.datetime.strptime(s, "%d %B %Y")
+   ```
+
   * Will need to update home.html and home view to also take date
 
 * Look into Reusing modal for edit items
