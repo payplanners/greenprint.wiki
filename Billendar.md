@@ -10,7 +10,7 @@ Displays Budget in Calendar format
 * Format text of budget items on day cell modal
 
 ## Functionality
-* ~~~Add Income/Expense buttons~~~
+* ~~Add Income/Expense buttons~~
   * Need to pass data to form to set date
   * When modal opens:
     * Collect Month and year from th.month-label (ex. January 2017)
