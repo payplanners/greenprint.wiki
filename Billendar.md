@@ -21,6 +21,7 @@ Displays Budget in Calendar format
   ```
   * Look into using a default
   * Look into passing kwargs to view
+    * If not, pass as parameter and update home.html to pass today's date
   * Convert to datetime object in view
   ```python
 s = curdate
